@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ais Brows — салон красоты в Кызылорде</title>
+<meta name="description" content="Ais Brows: перманент бровей и губ, ресницы, маникюр, макияж и причёски в Кызылорде. Запись через WhatsApp.">
+<meta name="theme-color" content="#0b0a0c">
+<link rel="icon" href="favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--ink:#0b0a0c;--iv:#f6efe9;--rose:#f3d3d6;--wine:#c2405f;--gold:#f0b3c4;--e:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--iv);font:16px/1.6 "Helvetica Neue",Arial,sans-serif;overflow-x:hidden;transition:background .8s,color .8s}
+body.pr{background:#0f080b radial-gradient(ellipse at 85% 0,rgba(240,100,150,.2),transparent 60%) fixed;color:var(--iv)}
+h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:500;line-height:1.05}
+a{color:inherit;text-decoration:none}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+main{position:static}nav,footer{position:relative;z-index:3}
+.cur{position:fixed;inset:0;z-index:99;display:flex;pointer-events:none}
+.cur i{flex:1;background:#050405;transition:transform 1.6s var(--e) .9s}
+.cur i:first-child{border-right:1px solid var(--gold)}
+.cur b{position:absolute;inset:0;display:grid;place-items:center;font:500 clamp(40px,12vw,120px) Georgia,serif;color:var(--gold);transition:opacity .6s .8s;letter-spacing:.04em}
+.cur.o i:first-child{transform:translateX(-101%)}.cur.o i:last-child{transform:translateX(101%)}.cur.o b{opacity:0}
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 5vw 14px;backdrop-filter:blur(14px);background:rgba(11,10,12,.35);z-index:50}
+body.pr nav{background:rgba(15,8,11,.5)}
+nav .logo{font:600 22px Georgia,serif;color:var(--gold)}nav div{display:flex;gap:22px;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+nav a.on{border-bottom:1px solid var(--gold)}
+section{padding:110px 6vw;position:relative;z-index:3}[hidden]{display:none!important}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(ellipse 45% 70% at 50% 0,rgba(255,190,215,.28),transparent 70%)}
+.hero{z-index:auto}.hero h1{position:relative;z-index:1;font-size:clamp(44px,13.5vw,176px);letter-spacing:.07em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.3px rgba(255,214,228,.55);text-shadow:0 0 60px rgba(240,100,150,.35)}.hero>*:not(h1):not(.snow){position:relative;z-index:3}.hero::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,rgba(255,200,220,.3),transparent 50%);clip-path:polygon(8% 0,38% 0,100% 100%,40% 100%);filter:blur(24px)}
+@keyframes sh{to{background-position:-200% 0}}
+.hero p{max-width:520px;margin:16px 0 28px;opacity:.85}
+.tag{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:5px 16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+.btn{display:inline-block;background:var(--gold);color:#1a1209;padding:14px 30px;border-radius:99px;font-weight:600;transition:.4s var(--e);border:0;cursor:pointer;font-size:15px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(240,179,196,.4)}
+.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.snow s{position:absolute;top:-10px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,105vh)}}
+h2{font-size:clamp(34px,6vw,64px);margin-bottom:28px}h2 em{color:var(--gold)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+.about p{opacity:.85;margin-bottom:14px;max-width:520px}.num{display:flex;gap:34px;margin-top:24px}.num b{display:block;font:500 40px Georgia,serif;color:var(--gold)}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 24px 24px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.acc{display:flex;gap:12px;height:520px}
+.acc a{position:relative;flex:1;border-radius:22px;overflow:hidden;background:#000 var(--bg) center/cover;filter:brightness(.4);transition:flex .9s var(--e),filter .9s;display:flex;align-items:flex-end;padding:24px;cursor:pointer}
+.acc a::before{content:"";position:absolute;top:0;left:50%;width:140%;height:60%;transform:translateX(-50%);background:radial-gradient(ellipse at top,rgba(255,170,205,.75),transparent 65%);opacity:0;transition:.9s}
+.acc a.on{flex:3.4;filter:none}.acc a.on::before{opacity:.5}
+.acc a:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.8))}
+.acc h3{position:relative;z-index:1;font-size:26px}.acc small{position:relative;z-index:1;display:block;opacity:0;max-height:0;transition:.7s .2s;font-size:14px}.acc a.on small{opacity:.9;max-height:60px}
+.gal{columns:3 220px;gap:14px}.gal img{width:100%;margin-bottom:14px;border-radius:18px;display:block;transition:transform .8s var(--e)}.gal img:hover{transform:scale(1.03) rotate(-.6deg)}
+.rev{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 4px 40px;perspective:1000px;scrollbar-width:none}
+.glass{flex:0 0 min(340px,82vw);scroll-snap-align:center;padding:34px 28px;border-radius:26px;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(18px);box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 1px rgba(255,255,255,.4);transition:transform .4s var(--e);transform-style:preserve-3d}
+.glass q{display:block;font:italic 22px/1.4 Georgia,serif;margin-bottom:22px}.glass span{color:var(--gold);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.rv{opacity:0;transform:translateY(46px);transition:opacity 1s,transform 1s var(--e)}.rv.in{opacity:1;transform:none}
+.pg{padding-top:130px;min-height:100vh}.pg h1{font-size:clamp(40px,8vw,84px);margin-bottom:10px}.pg h1 em{color:var(--gold)}
+.cat{margin-top:56px}.cat h2{font-size:clamp(28px,4vw,44px);border-bottom:1px solid rgba(240,179,196,.25);padding-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.it{display:flex;justify-content:space-between;align-items:center;gap:14px;background:rgba(255,255,255,.05);backdrop-filter:blur(10px);border-radius:18px;padding:20px 22px;box-shadow:0 8px 28px rgba(0,0,0,.35);border:1px solid rgba(240,179,196,.18);cursor:pointer}
+.it:hover{translate:14px 0;box-shadow:-14px 16px 46px rgba(240,80,140,.28);border-color:var(--gold)}
+.it.s{background:linear-gradient(120deg,rgba(240,100,150,.3),rgba(255,255,255,.06));border-color:var(--gold)}
+.it b{display:block;font-weight:600}.it span{color:var(--gold);font:500 20px Georgia,serif;white-space:nowrap}
+.it i{flex:0 0 34px;height:34px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold);transition:.3s}.it.s i{background:var(--gold);color:#1a1209;transform:rotate(45deg)}
+.bar{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translate(-50%,150%);z-index:60;width:min(560px,92vw);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px 14px 24px;border-radius:99px;background:rgba(26,18,20,.92);color:#fff;backdrop-filter:blur(16px);transition:transform .7s var(--e)}
+.bar.on{transform:translate(-50%,0)}.bar small{display:block;opacity:.7}
+footer{padding:90px 6vw 50px;text-align:center;border-top:1px solid rgba(240,179,196,.3);background:var(--ink);color:var(--iv)}
+footer h2{font-size:clamp(54px,16vw,170px);margin:0 0 20px;background:linear-gradient(100deg,#a8506a,#ffe0e8 40%,#d9708f 60%,#ffe0e8);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:sh 7s linear infinite}
+footer p{opacity:.8;margin-bottom:6px}footer .btn{margin:20px 0}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}.chip{border:1px solid var(--gold);color:var(--gold);background:none;padding:8px 18px;border-radius:99px;cursor:pointer;font-size:14px;transition:.3s}.chip.on{background:var(--gold);color:#1a1209}.gal img.h{display:none}
+.lit{position:relative;overflow:hidden;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .45s var(--e),translate .5s var(--e),box-shadow .5s,border-color .4s,background .4s}
+.lit::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .5s;background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(255,150,195,.42),transparent 65%)}.lit:hover::before{opacity:1}
+.lit:hover{box-shadow:0 30px 70px rgba(240,80,140,.28),inset 0 0 0 1px rgba(240,179,196,.45)}
+.card{padding:5vw;border-radius:30px;background:linear-gradient(135deg,rgba(240,100,150,.18),rgba(255,255,255,.03));border:1px solid rgba(240,179,196,.3)}
+.acc a{transform:perspective(900px) rotateY(var(--ry,0deg))}.acc a:after{background:radial-gradient(240px circle at var(--mx,50%) var(--my,30%),rgba(255,150,195,.35),transparent 60%),linear-gradient(transparent 45%,rgba(0,0,0,.8))}
+@media(max-width:760px){.about{grid-template-columns:1fr}.acc{flex-direction:column;height:auto}.acc a{flex:none;height:96px}.acc a.on{height:340px}nav div{gap:14px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+</style></head><body>
+<div class="cur" id="cur"><i></i><i></i><b>Ais Brows</b></div>
+<canvas id="gl"></canvas>
+<nav><a class="logo" href="#home">Ais Brows</a><div><a href="#home" id="n1" class="on">Салон</a><a href="#prices" id="n2">Прайс и запись</a></div></nav>
+<main>
+<div id="home">
+<section class="hero"><div class="snow" id="snow"></div><span class="tag">Новогодние окошки открыты</span><h1>Ais Brows</h1><p>Салон красоты в Кызылорде: перманент, ресницы, маникюр, макияж и причёски. Красота, которая выглядит естественно.</p><a class="btn" href="#prices">Выбрать услуги</a></section>
+<section class="about"><div class="rv"><h2>Красота <em>в деталях</em></h2><p>Салон основала мастер Айсана Кадирбайкызы. Здесь работают с бровями, ресницами и губами, делают маникюр, свадебный и вечерний макияж, укладки.</p><p>Каждая работа начинается с разговора: что вам идёт и как вы хотите выглядеть.</p><div class="num"><div><b>26 тыс.</b>подписчиков</div><div><b>5+</b>направлений</div></div></div><img class="rv" src="assets/brow.jpg" alt="Перманент бровей, работа мастера Ais Brows"></section>
+<section><h2 class="rv">Четыре <em>направления</em></h2><div class="acc rv" id="acc"></div></section>
+<section id="course"><div class="about card"><img class="rv" src="assets/course.jpg" alt="Базовый курс permanent с нуля" style="aspect-ratio:auto;border-radius:24px"><div class="rv"><h2>Обучение <em>с нуля</em></h2><p>Базовый курс permanent: колористика и подбор формы бровей, анатомия и особенности кожи, пудровое напыление, растушёвка и комбинированные методы. Практика на моделях под руководством опытного мастера.</p><p>Направления: ПМ губ, ПМ бровей, микроблейдинг. Бонус: ремувер и лазерное удаление.</p><a class="btn" id="wa1" target="_blank" rel="noopener">Узнать про курс</a></div></div></section>
+<section><h2 class="rv">Наши <em>работы</em></h2><div class="chips" id="chips"></div><div class="gal" id="gal"></div></section>
+<section><h2 class="rv">Что говорят <em>клиентки</em></h2><div class="rev" id="rev"></div></section>
+</div>
+<div id="prices" hidden><section class="pg"><h1 class="serif">Прайс <em>и запись</em></h1><p>Нажмите на услуги, которые нужны, и отправьте заявку в WhatsApp. Мастер подтвердит время.</p><div id="cats"></div><div style="height:120px"></div></section></div>
+</main>
+<footer><h2>Ais Brows</h2><p>Кызылорда, ул. Аскара Токмагамбетова, 27</p><p style="font-size:14px;opacity:.65">Обучение: проспект Астана, 79</p><p>Instagram: <a href="https://www.instagram.com/aisbrows_beauty" target="_blank" rel="noopener">@aisbrows_beauty</a></p><a class="btn" id="wa0" target="_blank" rel="noopener">Написать в WhatsApp</a><p style="font-size:13px;opacity:.5">С Новым годом! ✦ 2027</p></footer>
+<div class="bar" id="bar"><div><b id="cnt"></b><small id="sum"></small></div><a class="btn" id="wa" target="_blank" rel="noopener">Записаться</a></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const PH="77768888647",$=i=>document.getElementById(i);
+const CATS=[["Перманентный макияж",[["Микроблейдинг (волосковая техника)","40 000"],["Перманент бровей","35 000"],["Перманент век (межресничка)","30 000"],["Перманент губ","40 000"],["Коррекция перманента","20 000"]]],
+["Брови и уход за ресницами",[["Ламинирование бровей","6 000"],["Ламинирование ресниц","7 000"],["Комбо: брови и ресницы","12 000"],["Коррекция бровей","2 000"],["Покраска","2 000"]]],
+["Наращивание ресниц",[["Классика","6 000"],["2D / 3D","7 000"],["Мега объём (4,5D)","9 000"],["Мокрый эффект","8 000"],["Лучики","9 000"],["Мокрые лучики","10 000"],["Аниме","12 000"],["LED-ресницы от","8 000"]]],
+["Ногти",[["Чистка","2 500"],["Снятие","1 000"],["Японский маникюр","5 000"],["Гель-покрытие","5 000"],["Наращивание","7 000"],["Наращивание 1 пальца","700"],["Дизайн от","500"],["Педикюр (гель)","7 000"],["Педикюр (смарт)","8 000"],["Комбо к услуге +","1 500"]]],
+["Обучение и удаление",[["Базовый курс permanent с нуля","по запросу"],["Лазерное удаление перманента и татуировок","по запросу"]]],
+["Макияж и причёски",[["Дневной макияж","7 000"],["Вечерний макияж","8 000–9 000"],["Свадебный макияж","10 000"],["Макияж для фотосессии","9 000"],["Возрастной макияж","8 000"],["Укладка от","5 000"],["Локоны от","6 000"],["Голливудские локоны от","7 000"],["Гладкий пучок","8 000"],["Пучок с локонами","9 000"],["Плетёный пучок","10 000"],["Свадебный пакет: невеста","27 000"]]]];
+const DIR=[["Брови","Перманент, ламинирование, коррекция","brow.jpg",0],["Ресницы","Классика, объём, аниме, LED","lash.jpg",2],["Ногти","Маникюр, педикюр, дизайн","nail2.jpg",3],["Губы и макияж","Перманент губ, макияж, причёски","lips.jpg",4]];
+const GAL=[["nail2","Ногти"],["b_ba1","Брови"],["l1","Губы"],["lash","Ресницы"],["makeup","Макияж"],["nail1","Ногти"],["b_mask1","Брови"],["l5","Губы"],["xmas","Ногти"],["b3","Брови"],["l2","Губы"],["nail3","Ногти"],["b5","Брови"],["l6","Губы"],["nail4","Ногти"],["brow2","Брови"],["l3","Губы"],["nail5","Ногти"],["b_ba2","Брови"],["l4","Губы"],["nail6","Ногти"],["b6","Брови"],["lips","Губы"],["b7","Брови"],["b8","Брови"]];
+const REV=[["Все говорят, что мои брови получились очень красивыми. Спасибо!","Клиентка · брови"],["Сначала боялась, как всё получится, а результат мне очень понравился.","Клиентка · брови"],["Брови стали хитом: все спрашивают, где я их делала. Пусть у вас будет больше клиентов!","Клиентка · брови"],["Теперь брови выглядят как свои собственные. Получилось великолепно.","Клиентка · перманент"],["Забыла написать, а результат отличный. Огромное спасибо!","Клиентка · перманент"]];
+$("acc").innerHTML=DIR.map((d,i)=>`<a style="--bg:url(assets/${d[2]})" data-c="${d[3]}"${i?"":' class="on"'}><div><h3 class="serif">${d[0]}</h3><small>${d[1]}</small></div></a>`).join("");
+$("gal").innerHTML=GAL.map(g=>`<img class="rv" loading="lazy" data-c="${g[1]}" src="assets/${g[0]}.jpg" alt="${g[1]}: работа салона Ais Brows">`).join("");
+$("chips").innerHTML=["Все","Брови","Губы","Ресницы","Ногти","Макияж"].map((c,i)=>`<button class="chip${i?"":" on"}">${c}</button>`).join("");
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));b.classList.add("on");document.querySelectorAll("#gal img").forEach(i=>i.classList.toggle("h",b.textContent!=="Все"&&i.dataset.c!==b.textContent))});
+$("rev").innerHTML=REV.map(r=>`<div class="glass"><q>«${r[0]}»</q><span>${r[1]}</span></div>`).join("");
+document.querySelectorAll("#acc a").forEach(a=>{const on=()=>{document.querySelectorAll("#acc a").forEach(x=>x.classList.remove("on"));a.classList.add("on")};a.onmouseenter=on;a.onclick=()=>{if(a.classList.contains("on")){go(+a.dataset.c)}else on()}});
+function go(c){location.hash="prices";setTimeout(()=>{const e=$("c"+c);scrollTo({top:e.offsetTop-90,behavior:"smooth"})},60)}
+const fm=v=>/\d/.test(v)?v+" ₸":v,sel=new Set(),n=s=>+s.replace(/\D/g,"").slice(0,s.includes("–")?s.indexOf("–"):9)||0;
+$("cats").innerHTML=CATS.map((c,ci)=>`<div class="cat rv" id="c${ci}"><h2 class="serif">${c[0]}</h2><div class="grid">${c[1].map((s,si)=>`<div class="it rv" data-k="${ci}-${si}"><div><b>${s[0]}</b></div><span>${fm(s[1])}</span><i>+</i></div>`).join("")}</div></div>`).join("");
+document.querySelectorAll(".it,.glass,.card,.acc a").forEach(e=>{if(!e.matches(".acc a"))e.classList.add("lit");e.onpointermove=ev=>{const b=e.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width,y=(ev.clientY-b.top)/b.height;e.style.setProperty("--mx",x*100+"%");e.style.setProperty("--my",y*100+"%");e.style.setProperty("--ry",(x-.5)*14+"deg");e.style.setProperty("--rx",(.5-y)*8+"deg")};e.onpointerleave=()=>{e.style.setProperty("--ry","0deg");e.style.setProperty("--rx","0deg")}});
+document.querySelectorAll(".it").forEach(e=>e.onclick=()=>{const k=e.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);e.classList.toggle("s");upd()});
+function upd(){let t=0,l=[];sel.forEach(k=>{const[a,b]=k.split("-"),s=CATS[a][1][b];t+=n(s[1].replace(/\s/g,""));l.push(s[0]+(/\d/.test(s[1])?" ("+s[1]+" ₸)":""))});
+$("bar").classList.toggle("on",sel.size>0&&location.hash==="#prices");$("cnt").textContent="Выбрано услуг: "+sel.size;$("sum").textContent="Примерно "+t.toLocaleString("ru")+" ₸";
+$("wa").href="https://wa.me/"+PH+"?text="+encodeURIComponent("Здравствуйте! Хочу записаться в Ais Brows: "+l.join(", ")+". Итого примерно "+t.toLocaleString("ru")+" ₸. Удобные день и время: ")}
+$("wa1").href="https://wa.me/"+PH+"?text="+encodeURIComponent("Здравствуйте! Хочу узнать про курс обучения permanent.");
+$("wa0").href="https://wa.me/"+PH+"?text="+encodeURIComponent("Здравствуйте! Хочу записаться в Ais Brows.");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+function route(){const p=location.hash==="#prices";document.body.classList.toggle("pr",p);$("home").hidden=p;$("prices").hidden=!p;$("n1").classList.toggle("on",!p);$("n2").classList.toggle("on",p);scrollTo(0,0);document.querySelectorAll(".rv:not(.in)").forEach((e,i)=>{e.style.transitionDelay=(i%4)*.08+"s";io.observe(e)});upd()}
+addEventListener("hashchange",route);route();
+$("snow").innerHTML=Array.from({length:34},()=>`<s style="left:${Math.random()*100}%;animation-duration:${7+Math.random()*9}s;animation-delay:-${Math.random()*12}s;transform:scale(${.5+Math.random()})"></s>`).join("");
+setTimeout(()=>{$("cur").classList.add("o");setTimeout(()=>$("cur").remove(),3000)},500);
+/* 3D: флакон лака на главной, кристалл в прайсе */
+let R,S,C,B,K;
+if(window.THREE&&!matchMedia("(prefers-reduced-motion:reduce)").matches){try{
+R=new THREE.WebGLRenderer({canvas:$("gl"),alpha:true,antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,1.5));
+S=new THREE.Scene();C=new THREE.PerspectiveCamera(35,1,.1,50);C.position.z=9;
+S.add(new THREE.AmbientLight(0xffffff,.55));
+const L=new THREE.PointLight(0xffd6e6,1.8);L.position.set(3,5,6);S.add(L);
+const L2=new THREE.PointLight(0xff4f9a,1.2,25);L2.position.set(-5,-2,4);S.add(L2);
+const M=(c,r,m)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
+B=new THREE.Group();
+B.add(new THREE.Mesh(new THREE.CylinderGeometry(.85,.95,1.9,48),M(0xd9708f,.1,.7)));
+const nk=new THREE.Mesh(new THREE.CylinderGeometry(.32,.32,.4,32),M(0xf0b3c4,.25,.9));nk.position.y=1.15;B.add(nk);
+const cp=new THREE.Mesh(new THREE.CylinderGeometry(.36,.36,1.5,32),M(0x0e0e0e,.2,.8));cp.position.y=2.05;B.add(cp);
+S.add(B);
+K=new THREE.Mesh(new THREE.OctahedronGeometry(1.1,0),new THREE.MeshStandardMaterial({color:0xf3c6cf,roughness:.08,metalness:.75,flatShading:true}));S.add(K);
+const rs=()=>{R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()};rs();addEventListener("resize",rs);
+const loop=()=>{const y=scrollY,h=innerHeight,p=location.hash==="#prices",w=innerWidth>760,t=y/h,n=performance.now();
+K.visible=p;
+B.position.set((w?(p?3.2:2.7):1.3)*Math.sin(t*1.5+(p?1:0)),(w?0:1.2)+Math.sin(t*1.1)*.5,-Math.abs(Math.sin(t*.7))*1.5);
+B.rotation.set(.2+Math.sin(t)*.25,y*.004+n*.0004,.12-Math.sin(t*1.5)*.15);B.scale.setScalar((w?1.05:.62)*(p?.8:1));
+K.position.set((w?-3.2:-1.6)*Math.sin(t*1.8),(w?1.2:2.4)-Math.sin(t*1.2),-1.5);K.rotation.set(y*.004,y*.006+n*.0005,0);K.scale.setScalar(w?.9:.5);
+R.render(S,C);requestAnimationFrame(loop)};loop()}catch(e){$("gl").remove()}}
+</script></body></html>
